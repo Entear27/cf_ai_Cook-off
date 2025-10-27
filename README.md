@@ -2,6 +2,12 @@
 
 A Cloudflare Workers project that provides AI-powered translation using Llama 3.
 
+# Credits
+
+The following video was used to build from it's template and connect towards cloudflare worker- https://www.bing.com/videos/riverview/relatedvideo?&q=cloudflaire+workers+start+guide&&mid=F94DE7DE046D9F12E67FF94DE7DE046D9F12E67F&mmscn=mtsc&aps=11&FORM=VRDGAR
+
+As per the recommendation as well AI was used to sort the user-input into translation, as well properly format this and the readme. The prompts will be used in a seperate prompts sheet
+
 ## Setup & Development
 
 Install dependencies:
